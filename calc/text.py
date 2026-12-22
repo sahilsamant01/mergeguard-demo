@@ -1,2 +1,2 @@
 def shout(s):
-    return s.upper() + "!"
+    return s.strip().upper() + "!"
