@@ -69,7 +69,7 @@ def decide(run: dict | None, head_sha: str, root: Path) -> tuple[list[str] | Non
     if block.get("head_sha") != head_sha:
         return None, "the result is for another commit"
     if block.get("mode") == "full":
-        return None, f"MergeGuard chose the full suite: {block.get('reason')}"
+        return None, f"{block.get('reason')} (MergeGuard's choice)"
     if block.get("mode") != "select":
         return None, "unknown mode"
     files = block.get("files")
