@@ -1,3 +1,3 @@
 def mean(xs):
-    xs = list(xs)
+    xs = tuple(xs)
     return sum(xs) / len(xs)
